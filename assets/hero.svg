@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Hi, I'm funni — Frontend Engineer based in Wuhan, China">
+  <title>Hi, I'm funni — Frontend Engineer based in Wuhan, China</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#0A1026"/>
+      <stop offset="1" stop-color="#080B1A"/>
+    </linearGradient>
+
+    <radialGradient id="spot" cx="0.5" cy="1" r="0.75">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.48" stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-350" y1="0" x2="-100" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-350;1550" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-100;1800" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="tagBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.25"/>
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <radialGradient id="fadeGrad" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <mask id="gridMask">
+      <rect width="1200" height="420" fill="url(#fadeGrad)"/>
+    </mask>
+
+    <clipPath id="round">
+      <rect width="1200" height="420" rx="28"/>
+    </clipPath>
+
+    <filter id="blobBlur" filterUnits="userSpaceOnUse" x="-150" y="-150" width="1500" height="720">
+      <feGaussianBlur stdDeviation="78"/>
+    </filter>
+
+    <filter id="titleGlow" filterUnits="userSpaceOnUse" x="-50" y="40" width="1300" height="260">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" filterUnits="userSpaceOnUse" x="340" y="200" width="520" height="80">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style><![CDATA[
+      .mono { font-family: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, "Courier New", monospace; }
+      .sans { font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+
+      .b1 { animation: drift1 12s ease-in-out infinite alternate; }
+      .b2 { animation: drift2 15s ease-in-out infinite alternate; }
+      .b3 { animation: drift3 18s ease-in-out infinite alternate; }
+      @keyframes drift1 { from { transform: translate(0px, 0px); } to { transform: translate(70px, 30px); } }
+      @keyframes drift2 { from { transform: translate(0px, 0px); } to { transform: translate(-60px, 35px); } }
+      @keyframes drift3 { from { transform: translate(0px, 0px); } to { transform: translate(45px, -30px); } }
+
+      .star { animation: twinkle 4s ease-in-out infinite; }
+      @keyframes twinkle { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.85; } }
+
+      .tag { opacity: 0; animation: tagCycle 12s linear infinite; }
+      .tag.t2 { animation-delay: 4s; }
+      .tag.t3 { animation-delay: 8s; }
+      @keyframes tagCycle {
+        0% { opacity: 0; }
+        4% { opacity: 0; }
+        7% { opacity: 1; }
+        26% { opacity: 1; }
+        30% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+
+      .pill { animation: pillFloat 5.5s ease-in-out infinite alternate; }
+      @keyframes pillFloat { from { transform: translateY(0px); } to { transform: translateY(-4px); } }
+
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.25); } }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#spot)"/>
+    <rect width="1200" height="420" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- aurora blobs -->
+    <g filter="url(#blobBlur)">
+      <circle class="b1" cx="150" cy="60" r="190" fill="#22d3ee" opacity="0.36"/>
+      <circle class="b2" cx="1080" cy="90" r="220" fill="#8b5cf6" opacity="0.38"/>
+      <circle class="b3" cx="890" cy="420" r="210" fill="#f472b6" opacity="0.24"/>
+    </g>
+
+    <!-- stars -->
+    <g fill="#e0f2fe">
+      <circle class="star" cx="86" cy="96" r="1.6" style="animation-delay:-0.4s"/>
+      <circle class="star" cx="148" cy="170" r="1.2" style="animation-delay:-1.8s"/>
+      <circle class="star" cx="228" cy="66" r="1.4" style="animation-delay:-2.6s"/>
+      <circle class="star" cx="312" cy="140" r="1.1" style="animation-delay:-0.9s"/>
+      <circle class="star" cx="960" cy="150" r="1.5" style="animation-delay:-1.2s"/>
+      <circle class="star" cx="1042" cy="72" r="1.2" style="animation-delay:-2.2s"/>
+      <circle class="star" cx="1120" cy="180" r="1.6" style="animation-delay:-0.2s"/>
+      <circle class="star" cx="910" cy="238" r="1.1" style="animation-delay:-3.1s"/>
+      <circle class="star" cx="96" cy="286" r="1.3" style="animation-delay:-1.5s"/>
+      <circle class="star" cx="1114" cy="300" r="1.3" style="animation-delay:-2.8s"/>
+    </g>
+
+    <!-- window chrome -->
+    <g>
+      <circle cx="38" cy="36" r="6" fill="#fb7185"/>
+      <circle cx="62" cy="36" r="6" fill="#fbbf24"/>
+      <circle cx="86" cy="36" r="6" fill="#34d399"/>
+      <text class="mono" x="108" y="41" font-size="14" fill="#64748b">funni@github</text>
+      <text class="mono" x="1160" y="41" font-size="13" fill="#475569" text-anchor="end">~/README.md</text>
+    </g>
+
+    <!-- role pill -->
+    <g>
+      <rect x="352" y="63" width="496" height="36" rx="18" fill="#0b1020" fill-opacity="0.72" stroke="url(#tagBorder)" stroke-width="1.2"/>
+      <circle class="pulse" cx="382" cy="81" r="4" fill="#34d399"/>
+      <text class="mono" x="609" y="87" font-size="15" fill="#7dd3fc" text-anchor="middle" letter-spacing="3.2">FRONTEND ENGINEER · WUHAN, CHINA</text>
+    </g>
+
+    <!-- title -->
+    <text class="sans" x="600" y="221" font-size="148" font-weight="900" fill="url(#titleGrad)" text-anchor="middle" letter-spacing="12" filter="url(#titleGlow)">FUNNI</text>
+    <text class="sans" x="600" y="221" font-size="148" font-weight="900" fill="url(#shine)" text-anchor="middle" letter-spacing="12">FUNNI</text>
+
+    <!-- accent underline -->
+    <rect x="520" y="242" width="160" height="3" rx="1.5" fill="url(#barGrad)" filter="url(#softGlow)"/>
+
+    <!-- rotating taglines -->
+    <g class="mono" text-anchor="middle" font-size="22" fill="#cbd5e1" letter-spacing="0.4">
+      <text class="tag t1" x="600" y="290">Turning complex ideas into clean, reliable interfaces.</text>
+      <text class="tag t2" x="600" y="290">Building small tools that make development feel lighter.</text>
+      <text class="tag t3" x="600" y="290">TypeScript · React · Next.js · Node.js · Dev Tooling</text>
+    </g>
+
+    <!-- tech pills -->
+    <g class="mono" font-size="16" fill="#e2e8f0">
+      <g class="pill" style="animation-delay:-0.2s">
+        <rect x="249" y="322" width="142" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.2"/>
+        <circle cx="271" cy="341" r="4" fill="#38bdf8"/>
+        <text x="285" y="347">TypeScript</text>
+      </g>
+      <g class="pill" style="animation-delay:-1.4s">
+        <rect x="405" y="322" width="98" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.2"/>
+        <circle cx="427" cy="341" r="4" fill="#61dafb"/>
+        <text x="441" y="347">React</text>
+      </g>
+      <g class="pill" style="animation-delay:-2.6s">
+        <rect x="517" y="322" width="116" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.2"/>
+        <circle cx="539" cy="341" r="4" fill="#e2e8f0"/>
+        <text x="553" y="347">Next.js</text>
+      </g>
+      <g class="pill" style="animation-delay:-0.8s">
+        <rect x="647" y="322" width="116" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.2"/>
+        <circle cx="669" cy="341" r="4" fill="#4ade80"/>
+        <text x="683" y="347">Node.js</text>
+      </g>
+      <g class="pill" style="animation-delay:-3.4s">
+        <rect x="777" y="322" width="80" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.2"/>
+        <circle cx="799" cy="341" r="4" fill="#a78bfa"/>
+        <text x="813" y="347">Koa</text>
+      </g>
+      <g class="pill" style="animation-delay:-2s">
+        <rect x="871" y="322" width="80" height="38" rx="19" fill="#0f172a" fill-opacity="0.6" stroke="#94a3b8" stroke-opacity="0.2"/>
+        <circle cx="893" cy="341" r="4" fill="#f472b6"/>
+        <text x="907" y="347">zsh</text>
+      </g>
+    </g>
+
+    <!-- footer microcopy -->
+    <text class="mono" x="600" y="397" font-size="13" fill="#64748b" text-anchor="middle" letter-spacing="2.6">CALM INTERFACES · FAST FEEDBACK LOOPS · SHARP TOOLING</text>
+  </g>
+
+  <!-- frame -->
+  <rect x="1" y="1" width="1198" height="418" rx="27" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+</svg>
