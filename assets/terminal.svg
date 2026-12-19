@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Animated ASCII terminal card for funni — frontend engineer in Wuhan, China">
+  <title>funni — frontend engineer · wuhan, china</title>
+  <defs>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050814"/>
+      <stop offset="0.55" stop-color="#0A1026"/>
+      <stop offset="1" stop-color="#070B18"/>
+    </linearGradient>
+
+    <radialGradient id="spot" cx="0.5" cy="0.42" r="0.65">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="bannerGrad" gradientUnits="userSpaceOnUse" x1="231" y1="0" x2="969" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.35" stop-color="#60a5fa"/>
+      <stop offset="0.68" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-350" y1="0" x2="-120" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-350;1650" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-120;1880" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#818cf8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="ruleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#67e8f9" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#818cf8" stop-opacity="0.7"/>
+      <stop offset="0.8" stop-color="#f472b6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="fadeGrad" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <mask id="gridMask">
+      <rect width="1200" height="500" fill="url(#fadeGrad)"/>
+    </mask>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity="0.02"/>
+    </pattern>
+
+    <clipPath id="round"><rect width="1200" height="500" rx="24"/></clipPath>
+
+    <filter id="blobBlur" filterUnits="userSpaceOnUse" x="-150" y="-150" width="1500" height="800">
+      <feGaussianBlur stdDeviation="78"/>
+    </filter>
+    <filter id="bannerGlow" filterUnits="userSpaceOnUse" x="140" y="50" width="920" height="280">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter><clipPath id="s1cmd"><rect x="64" y="376" width="0" height="36"><animate attributeName="width" values="0;0;12;24;36;48;60;72;84;96;108;108" keyTimes="0;0.0225;0.0275;0.0325;0.0375;0.0425;0.0475;0.0525;0.0575;0.0625;0.0675;1" calcMode="discrete" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s1o1"><rect x="64" y="408" width="0" height="36"><animate attributeName="width" values="0;0;576;576" keyTimes="0;0.0825;0.1225;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s1o2"><rect x="64" y="440" width="0" height="36"><animate attributeName="width" values="0;0;684;684" keyTimes="0;0.1275;0.1675;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s2cmd"><rect x="64" y="376" width="0" height="36"><animate attributeName="width" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;192" keyTimes="0;0.26;0.26281;0.26562;0.26844;0.27125;0.27406;0.27687;0.27969;0.2825;0.28531;0.28813;0.29094;0.29375;0.29656;0.29938;0.30219;0.305;1" calcMode="discrete" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s2o1"><rect x="64" y="408" width="0" height="36"><animate attributeName="width" values="0;0;600;600" keyTimes="0;0.32;0.36;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s2o2"><rect x="64" y="440" width="0" height="36"><animate attributeName="width" values="0;0;744;744" keyTimes="0;0.365;0.405;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s3cmd"><rect x="64" y="376" width="0" height="36"><animate attributeName="width" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;168" keyTimes="0;0.505;0.50821;0.51143;0.51464;0.51786;0.52107;0.52429;0.5275;0.53071;0.53393;0.53714;0.54036;0.54357;0.54679;0.55;1" calcMode="discrete" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s3o1"><rect x="64" y="408" width="0" height="36"><animate attributeName="width" values="0;0;708;708" keyTimes="0;0.565;0.605;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s3o2"><rect x="64" y="440" width="0" height="36"><animate attributeName="width" values="0;0;588;588" keyTimes="0;0.61;0.65;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s4cmd"><rect x="64" y="376" width="0" height="36"><animate attributeName="width" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;168" keyTimes="0;0.75;0.75321;0.75643;0.75964;0.76286;0.76607;0.76929;0.7725;0.77571;0.77893;0.78214;0.78536;0.78857;0.79179;0.795;1" calcMode="discrete" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s4o1"><rect x="64" y="408" width="0" height="36"><animate attributeName="width" values="0;0;660;660" keyTimes="0;0.81;0.85;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="s4o2"><rect x="64" y="440" width="0" height="36"><animate attributeName="width" values="0;0;792;792" keyTimes="0;0.855;0.895;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <style><![CDATA[
+      .mono { font-family: "JetBrains Mono", "Cascadia Code", "SF Mono", "Fira Code", Consolas, "Courier New", monospace; }
+
+      .b1 { animation: drift1 13s ease-in-out infinite alternate; }
+      .b2 { animation: drift2 16s ease-in-out infinite alternate; }
+      .b3 { animation: drift3 19s ease-in-out infinite alternate; }
+      @keyframes drift1 { from { transform: translate(0px, 0px); } to { transform: translate(60px, 24px); } }
+      @keyframes drift2 { from { transform: translate(0px, 0px); } to { transform: translate(-54px, 28px); } }
+      @keyframes drift3 { from { transform: translate(0px, 0px); } to { transform: translate(38px, -22px); } }
+
+      .star { animation: twinkle 4s ease-in-out infinite; }
+      @keyframes twinkle { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.85; } }
+
+      .wave { animation: wave 2.6s ease-in-out infinite; }
+      @keyframes wave { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+
+      .cursor { animation: blink 1s steps(1, end) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+      .livedot { animation: dotpulse 2.2s ease-in-out infinite; }
+      @keyframes dotpulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="500" fill="url(#bg)"/>
+    <rect width="1200" height="500" fill="url(#spot)"/>
+    <rect width="1200" height="500" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <g filter="url(#blobBlur)">
+      <circle class="b1" cx="140" cy="80" r="180" fill="#22d3ee" opacity="0.30"/>
+      <circle class="b2" cx="1090" cy="100" r="210" fill="#8b5cf6" opacity="0.32"/>
+      <circle class="b3" cx="900" cy="500" r="200" fill="#f472b6" opacity="0.20"/>
+    </g>
+
+    <g>
+      <circle class="star" cx="78" cy="92" r="1.5" fill="#e0f2fe" style="animation-delay:-0.4s"/>
+      <circle class="star" cx="132" cy="168" r="1.2" fill="#e0f2fe" style="animation-delay:-1.8s"/>
+      <circle class="star" cx="206" cy="72" r="1.3" fill="#e0f2fe" style="animation-delay:-2.6s"/>
+      <circle class="star" cx="92" cy="286" r="1.2" fill="#e0f2fe" style="animation-delay:-1.5s"/>
+      <circle class="star" cx="148" cy="364" r="1.1" fill="#e0f2fe" style="animation-delay:-3.1s"/>
+      <circle class="star" cx="1018" cy="84" r="1.5" fill="#e0f2fe" style="animation-delay:-1.2s"/>
+      <circle class="star" cx="1086" cy="158" r="1.2" fill="#e0f2fe" style="animation-delay:-2.2s"/>
+      <circle class="star" cx="1146" cy="246" r="1.6" fill="#e0f2fe" style="animation-delay:-0.2s"/>
+      <circle class="star" cx="1052" cy="312" r="1.1" fill="#e0f2fe" style="animation-delay:-3.0s"/>
+      <circle class="star" cx="990" cy="380" r="1.3" fill="#e0f2fe" style="animation-delay:-2.0s"/>
+      <circle class="star" cx="86" cy="430" r="1.2" fill="#e0f2fe" style="animation-delay:-0.8s"/>
+      <circle class="star" cx="1132" cy="420" r="1.2" fill="#e0f2fe" style="animation-delay:-2.8s"/>
+    </g>
+
+    <!-- window chrome -->
+    <rect x="0" y="0" width="1200" height="48" fill="#ffffff" fill-opacity="0.02"/>
+    <circle cx="30" cy="24" r="5.5" fill="#fb7185"/>
+    <circle cx="52" cy="24" r="5.5" fill="#fbbf24"/>
+    <circle cx="74" cy="24" r="5.5" fill="#34d399"/>
+    <text class="mono" x="98" y="29" font-size="14" fill="#64748b">funni@github — ~/profile</text>
+    <text class="mono" x="1158" y="29" font-size="13" fill="#94a3b8" text-anchor="end"><tspan class="livedot" fill="#34d399">●</tspan> live</text>
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#1e293b" stroke-opacity="0.9"/>
+
+    <!-- animated ASCII banner -->
+    <g filter="url(#bannerGlow)">
+      <g class="wave" style="animation-delay:0.00s"><text class="mono" x="231" y="112" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#bannerGrad)"> ███████╗██╗   ██╗███╗   ██╗███╗   ██╗██╗</text></g><g class="wave" style="animation-delay:-0.12s"><text class="mono" x="231" y="146" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#bannerGrad)"> ██╔════╝██║   ██║████╗  ██║████╗  ██║██║</text></g><g class="wave" style="animation-delay:-0.24s"><text class="mono" x="231" y="180" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#bannerGrad)"> █████╗  ██║   ██║██╔██╗ ██║██╔██╗ ██║██║</text></g><g class="wave" style="animation-delay:-0.36s"><text class="mono" x="231" y="214" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#bannerGrad)"> ██╔══╝  ██║   ██║██║╚██╗██║██║╚██╗██║██║</text></g><g class="wave" style="animation-delay:-0.48s"><text class="mono" x="231" y="248" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#bannerGrad)"> ██║     ╚██████╔╝██║ ╚████║██║ ╚████║██║</text></g><g class="wave" style="animation-delay:-0.60s"><text class="mono" x="231" y="282" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#bannerGrad)"> ╚═╝      ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚═╝</text></g>
+    </g>
+    <g>
+      <g class="wave" style="animation-delay:0.00s"><text class="mono" x="231" y="112" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#shine)" aria-hidden="true"> ███████╗██╗   ██╗███╗   ██╗███╗   ██╗██╗</text></g><g class="wave" style="animation-delay:-0.12s"><text class="mono" x="231" y="146" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#shine)" aria-hidden="true"> ██╔════╝██║   ██║████╗  ██║████╗  ██║██║</text></g><g class="wave" style="animation-delay:-0.24s"><text class="mono" x="231" y="180" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#shine)" aria-hidden="true"> █████╗  ██║   ██║██╔██╗ ██║██╔██╗ ██║██║</text></g><g class="wave" style="animation-delay:-0.36s"><text class="mono" x="231" y="214" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#shine)" aria-hidden="true"> ██╔══╝  ██║   ██║██║╚██╗██║██║╚██╗██║██║</text></g><g class="wave" style="animation-delay:-0.48s"><text class="mono" x="231" y="248" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#shine)" aria-hidden="true"> ██║     ╚██████╔╝██║ ╚████║██║ ╚████║██║</text></g><g class="wave" style="animation-delay:-0.60s"><text class="mono" x="231" y="282" font-size="30" textLength="738" lengthAdjust="spacing" xml:space="preserve" fill="url(#shine)" aria-hidden="true"> ╚═╝      ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚═╝</text></g>
+    </g>
+
+    <text class="mono" x="394.8" y="334" font-size="19" fill="#7dd3fc" textLength="410.4" lengthAdjust="spacing" xml:space="preserve">[ frontend engineer · wuhan, china ]</text>
+
+    <rect x="64" y="358" width="1072" height="1.5" rx="0.75" fill="url(#ruleGrad)"/>
+
+    <!-- animated terminal scenes -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0075;0.215;0.226;1" dur="20s" repeatCount="indefinite"/>
+      <g clip-path="url(#s1cmd)"><text class="mono" x="64" y="402" font-size="20" textLength="108" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#34d399">$ </tspan><tspan fill="#f8fafc">whoami</tspan><tspan class="cursor" fill="#67e8f9">▌</tspan></text></g>
+      <g clip-path="url(#s1o1)"><text class="mono" x="64" y="434" font-size="20" fill="#cbd5e1" textLength="576" lengthAdjust="spacing" xml:space="preserve">funni — frontend engineer based in Wuhan, China.</text></g>
+      <g clip-path="url(#s1o2)"><text class="mono" x="64" y="466" font-size="20" fill="#cbd5e1" textLength="684" lengthAdjust="spacing" xml:space="preserve">I turn complex ideas into clean interfaces &amp; sharp tools.</text></g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.24;0.2475;0.46;0.471;1" dur="20s" repeatCount="indefinite"/>
+      <g clip-path="url(#s2cmd)"><text class="mono" x="64" y="402" font-size="20" textLength="192" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#34d399">$ </tspan><tspan fill="#f8fafc">cat stack.txt</tspan><tspan class="cursor" fill="#67e8f9">▌</tspan></text></g>
+      <g clip-path="url(#s2o1)"><text class="mono" x="64" y="434" font-size="20" fill="#cbd5e1" textLength="600" lengthAdjust="spacing" xml:space="preserve">TypeScript · React · Next.js · Node.js · Koa · zsh</text></g>
+      <g clip-path="url(#s2o2)"><text class="mono" x="64" y="466" font-size="20" fill="#cbd5e1" textLength="744" lengthAdjust="spacing" xml:space="preserve">Vite · Webpack · NestJS · pnpm · Jest · Cypress · Git · Docker</text></g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.485;0.4925;0.705;0.716;1" dur="20s" repeatCount="indefinite"/>
+      <g clip-path="url(#s3cmd)"><text class="mono" x="64" y="402" font-size="20" textLength="168" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#34d399">$ </tspan><tspan fill="#f8fafc">cat now.txt</tspan><tspan class="cursor" fill="#67e8f9">▌</tspan></text></g>
+      <g clip-path="url(#s3o1)"><text class="mono" x="64" y="434" font-size="20" fill="#cbd5e1" textLength="708" lengthAdjust="spacing" xml:space="preserve">building calm interfaces, sharp tools &amp; fast feedback loops</text></g>
+      <g clip-path="url(#s3o2)"><text class="mono" x="64" y="466" font-size="20" fill="#cbd5e1" textLength="588" lengthAdjust="spacing" xml:space="preserve">exploring AI-assisted development &amp; agent tooling</text></g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.73;0.7375;0.95;0.961;1" dur="20s" repeatCount="indefinite"/>
+      <g clip-path="url(#s4cmd)"><text class="mono" x="64" y="402" font-size="20" textLength="168" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#34d399">$ </tspan><tspan fill="#f8fafc">echo $LINKS</tspan><tspan class="cursor" fill="#67e8f9">▌</tspan></text></g>
+      <g clip-path="url(#s4o1)"><text class="mono" x="64" y="434" font-size="20" fill="#cbd5e1" textLength="660" lengthAdjust="spacing" xml:space="preserve">X → x.com/funni620   ·   GitHub → github.com/yangfengyi</text></g>
+      <g clip-path="url(#s4o2)"><text class="mono" x="64" y="466" font-size="20" fill="#cbd5e1" textLength="792" lengthAdjust="spacing" xml:space="preserve">Gist → gist.github.com/yangfengyi/b1f0f5c95336b1801bd1aa4a715964cd</text></g>
+    </g>
+
+    <rect width="1200" height="500" fill="url(#scan)"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="498" rx="23" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+</svg>
